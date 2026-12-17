@@ -1,4 +1,4 @@
-import { buildContext, SYSTEM_PROMPT } from "@/lib/knowledge";
+import { buildContext, jawabCadangan, SYSTEM_PROMPT } from "@/lib/knowledge";
 import { callModel } from "@/lib/providers";
 
 export const maxDuration = 60;
@@ -37,11 +37,12 @@ export async function POST(req) {
     return Response.json({ error: "Pesan kosong." }, { status: 400 });
   }
 
+  const cadangan = () => jawabCadangan(messages[messages.length - 1].content);
   try {
     const reply = await callModel({ system: SYSTEM_PROMPT + buildContext(), messages });
-    return Response.json({ reply: reply || "Maaf, aku belum bisa menjawab. Coba tanyakan dengan cara lain." });
+    return Response.json({ reply: reply?.replace(/\*\*/g, "") || cadangan() });
   } catch (e) {
     console.error(e);
-    return Response.json({ error: "Asisten sedang bermasalah. Periksa API key dan pengaturan model." }, { status: 500 });
+    return Response.json({ reply: cadangan() });
   }
 }
