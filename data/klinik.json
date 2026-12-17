@@ -1,0 +1,220 @@
+{
+ "profil": {
+  "nama": "Animora Vet",
+  "tagline": "Sahabat Sehat untuk Hewan Kesayangan",
+  "deskripsi": "Animora Vet adalah klinik hewan di Bekasi Utara yang siap merawat kesehatan dan kenyamanan hewan kesayangan Anda dengan teliti, hangat, dan penuh kasih.",
+  "visi": "Menjadi klinik hewan yang dipercaya keluarga karena perawatannya profesional, hangat, dan mengutamakan kesejahteraan hewan.",
+  "misi": "Memberikan layanan medis hewan yang profesional dan penuh kasih.\r\nMenyediakan fasilitas yang bersih, aman, dan nyaman bagi hewan maupun pemiliknya.\r\nMengedukasi pemilik hewan agar perawatan di rumah berjalan dengan benar.\r\nMenyampaikan biaya dan prosedur dengan jelas sebelum tindakan dilakukan.",
+  "alamat": "Bekasi Utara, Jawa Barat Indonesia",
+  "telepon": "05710520267",
+  "whatsapp": "6287886798928",
+  "email": "animoravet@gmail.com",
+  "instagram": "animoravet",
+  "jam_praktek": "Senin - Kamis|09.00 - 21.00\r\nJumat|Reservasi\r\nSabtu - Minggu|09.00 - 21.00",
+  "status_klinik": "Buka",
+  "catatan_status": "Sudah buka di Bekasi Utara"
+ },
+ "layanan": [
+  {
+   "nama": "Konsultasi",
+   "kategori": "Konsultasi",
+   "deskripsi": "Pemeriksaan kesehatan menyeluruh untuk mendeteksi keluhan sejak dini serta memberikan saran perawatan dan nutrisi yang sesuai bagi kucing dan anjing.",
+   "harga": 100000,
+   "harga_maks": null,
+   "satuan": "per kunjungan",
+   "status": "Aktif"
+  },
+  {
+   "nama": "Pengobatan & Terapi Medis",
+   "kategori": "Konsultasi",
+   "deskripsi": "Penanganan medis menyeluruh bagi hewan sakit, mencakup pemeriksaan fisik, diagnosis dokter hewan, serta pemberian obat atau terapi sesuai kondisi pasien.",
+   "harga": 300000,
+   "harga_maks": 500000,
+   "satuan": "per kunjungan",
+   "status": "Aktif"
+  },
+  {
+   "nama": "Vaksinasi",
+   "kategori": "Pencegahan",
+   "deskripsi": "Layanan vaksinasi terjadwal untuk kucing dan anjing guna membantu mencegah penyakit menular, diawali pemeriksaan kondisi hewan oleh dokter hewan.",
+   "harga": 225000,
+   "harga_maks": 250000,
+   "satuan": "per vaksinasi",
+   "status": "Aktif"
+  },
+  {
+   "nama": "Steril Jantan",
+   "kategori": "Bedah",
+   "deskripsi": "Tindakan sterilisasi pada kucing atau anjing jantan melalui prosedur bedah terstandar untuk membantu mengontrol perilaku, mencegah risiko gangguan reproduksi, serta menjaga kesehatan jangka panjang, didahului pemeriksaan awal oleh dokter hewan.",
+   "harga": 400000,
+   "harga_maks": 500000,
+   "satuan": "per tindakan",
+   "status": "Aktif"
+  },
+  {
+   "nama": "Operasi",
+   "kategori": "Bedah",
+   "deskripsi": "Layanan bedah minor hingga mayor dengan prosedur sterilisasi ketat serta pemantauan intensif sebelum dan sesudah tindakan.",
+   "harga": 1500000,
+   "harga_maks": 2000000,
+   "satuan": "per tindakan",
+   "status": "Aktif"
+  },
+  {
+   "nama": "Pemeriksaan Hematologi & Kimia Darah",
+   "kategori": "Diagnostik",
+   "deskripsi": "Pemeriksaan sampel darah di laboratorium untuk mengevaluasi fungsi organ, mendeteksi infeksi, serta memastikan kesiapan kondisi pasien sebelum tindakan medis maupun bedah.",
+   "harga": 500000,
+   "harga_maks": 1200000,
+   "satuan": "per sesi",
+   "status": "Aktif"
+  },
+  {
+   "nama": "Rontgen(X-Ray)",
+   "kategori": "Diagnostik",
+   "deskripsi": "Pemeriksaan pencitraan radiologi untuk melihat kondisi tulang, sendi, serta organ rongga dada dan perut secara akurat guna mendukung penegakan diagnosis medis.",
+   "harga": 200000,
+   "harga_maks": 1000000,
+   "satuan": "per view",
+   "status": "Aktif"
+  },
+  {
+   "nama": "Grooming",
+   "kategori": "Grooming",
+   "deskripsi": "Perawatan mandi sehat, potong kuku, dan kebersihan bulu yang dilakukan dengan sabar untuk menjaga kenyamanan serta kesehatan kulit anabul.",
+   "harga": 100000,
+   "harga_maks": 120000,
+   "satuan": "per sesi",
+   "status": "Aktif"
+  },
+  {
+   "nama": "Antar Jemput",
+   "kategori": "Grooming",
+   "deskripsi": "Layanan antar jemput hewan untuk grooming. Gratis sampai 2 km, lebih dari itu dikenakan biaya tambahan Rp25.000.",
+   "harga": 0,
+   "harga_maks": null,
+   "satuan": "gratis s.d. 2 km (+Rp25.000 jika lebih)",
+   "status": "Aktif"
+  },
+  {
+   "nama": "Pet Hotel (Penitipan)",
+   "kategori": "Penitipan",
+   "deskripsi": "Layanan penitipan hewan dengan pengawasan berkala dan lingkungan nyaman, didukung fasilitas antar-jemput terjadwal yang praktis bagi pemilik hewan.",
+   "harga": 60000,
+   "harga_maks": 80000,
+   "satuan": "per malam",
+   "status": "Aktif"
+  },
+  {
+   "nama": "USG",
+   "kategori": "Diagnostik",
+   "deskripsi": "Pemeriksaan USG diagnostik yang aman dan nyaman untuk membantu evaluasi organ dalam serta pemantauan kehamilan pada kucing dan anjing.",
+   "harga": 150000,
+   "harga_maks": null,
+   "satuan": "Per kunjungan",
+   "status": "Aktif"
+  },
+  {
+   "nama": "Dental Care (Perawatan Gigi & Scaling)",
+   "kategori": "Pencegahan",
+   "deskripsi": "Pembersihan karang gigi serta pemeriksaan kesehatan mulut dan gusi untuk mencegah infeksi, bau mulut, dan gangguan pencernaan pada kucing maupun anjing.",
+   "harga": 450000,
+   "harga_maks": 550000,
+   "satuan": "per sesi",
+   "status": "Aktif"
+  },
+  {
+   "nama": "Rawat inap",
+   "kategori": "Perawatan",
+   "deskripsi": "Perawatan intensif dengan pemantauan berkala oleh dokter hewan dan paramedis untuk mendukung pemulihan pasien secara aman dan nyaman.",
+   "harga": 60000,
+   "harga_maks": 100000,
+   "satuan": "per malam",
+   "status": "Aktif"
+  },
+  {
+   "nama": "Steril Betina",
+   "kategori": "Bedah",
+   "deskripsi": "Tindakan sterilisasi pada kucing atau anjing betina dengan prosedur bedah steril untuk mencegah kebuntingan yang tidak direncanakan serta menekan risiko infeksi atau gangguan organ reproduksi, dilengkapi evaluasi kondisi pasien dan pemantauan pemulihan.",
+   "harga": 700000,
+   "harga_maks": 900000,
+   "satuan": "per tindakan",
+   "status": "Aktif"
+  },
+  {
+   "nama": "Obat Cacing",
+   "kategori": "Pencegahan",
+   "deskripsi": "Pemberian obat antiparasit dengan dosis terukur sesuai berat badan hewan guna mencegah dan mengatasi infeksi cacing demi menjaga kesehatan pencernaan pasien.",
+   "harga": 50000,
+   "harga_maks": 60000,
+   "satuan": "per sesi",
+   "status": "Aktif"
+  }
+ ],
+ "artikel": [
+  {
+   "judul": "Kapan Kucing dan Anjing Perlu Divaksin?",
+   "kategori": "Kesehatan",
+   "ringkasan": "Vaksin melindungi hewan dari penyakit menular yang berbahaya. Kenali jadwal umum dan hal yang perlu disiapkan sebelum datang ke klinik.",
+   "isi": "Vaksinasi adalah salah satu cara paling efektif untuk melindungi hewan kesayangan dari penyakit menular. Anak kucing dan anak anjing biasanya mulai divaksin saat masih muda, lalu diulang beberapa kali dengan jarak waktu tertentu sampai kekebalannya terbentuk.\r\n\r\nSetelah rangkaian awal selesai, vaksin ulang diberikan secara berkala. Jadwal pastinya berbeda untuk setiap hewan, tergantung usia, riwayat kesehatan, dan gaya hidupnya, misalnya apakah hewan sering keluar rumah atau dititipkan di pet hotel.\r\n\r\nSebelum vaksin, pastikan hewan dalam kondisi sehat. Bawa buku kesehatan jika ada, dan ceritakan kepada dokter jika hewan baru saja sakit, nafsu makannya turun, atau pernah bereaksi tidak biasa setelah vaksin sebelumnya. Dokter akan menentukan jadwal yang paling sesuai.",
+   "status": "Terbit"
+  },
+  {
+   "judul": "Mengenali Tanda Hewan Kesayangan Sedang Tidak Sehat",
+   "kategori": "Kesehatan",
+   "ringkasan": "Hewan tidak bisa mengatakan apa yang ia rasakan. Perubahan kecil pada pola makan, tidur, dan perilaku sering menjadi tanda pertama.",
+   "isi": "Hewan cenderung menyembunyikan rasa sakit, jadi perubahan kecil sering kali penting. Perhatikan nafsu makan dan minum, pola buang air, tingkat energi, serta cara ia bergerak. Hewan yang biasanya aktif lalu mendadak lesu perlu diperhatikan lebih serius.\r\n\r\nTanda lain yang sebaiknya tidak diabaikan antara lain muntah atau diare yang berulang, napas yang terdengar berat, bulu rontok tidak biasa, garukan terus-menerus, dan mata atau hidung yang berair.\r\n\r\nJika Anda ragu, lebih baik berkonsultasi lebih awal. Pemeriksaan dini biasanya membuat penanganan lebih mudah. Untuk kondisi mendesak seperti sesak napas, kejang, atau luka parah, segera hubungi klinik.",
+   "status": "Terbit"
+  },
+  {
+   "judul": "Merawat Gigi Hewan di Rumah",
+   "kategori": "Tips Perawatan",
+   "ringkasan": "Masalah gigi sering baru terlihat ketika sudah parah. Kebiasaan sederhana di rumah membantu menjaga mulut hewan tetap sehat.",
+   "isi": "Karang gigi dan radang gusi cukup umum pada kucing dan anjing. Bau mulut yang tajam, gusi merah, atau hewan yang tampak ragu saat mengunyah bisa menjadi tanda ada masalah pada mulutnya.\r\n\r\nMenyikat gigi dengan sikat dan pasta khusus hewan adalah cara terbaik untuk menjaganya. Mulailah perlahan, biarkan hewan mengenal rasanya lebih dulu, dan beri pujian agar ia merasa nyaman. Jangan memakai pasta gigi manusia.\r\n\r\nPerawatan di rumah tidak menggantikan pemeriksaan rutin. Jika sudah terbentuk karang gigi, pembersihan oleh dokter hewan diperlukan agar mulutnya kembali sehat.",
+   "status": "Terbit"
+  },
+  {
+   "judul": "Memilih Makanan yang Tepat untuk Usia dan Kondisi Hewan",
+   "kategori": "Nutrisi",
+   "ringkasan": "Kebutuhan gizi anak, dewasa, dan hewan senior berbeda. Makanan yang pas membantu menjaga berat badan dan daya tahan tubuh.",
+   "isi": "Anak hewan membutuhkan nutrisi untuk tumbuh, hewan dewasa butuh keseimbangan untuk menjaga berat badan, sedangkan hewan senior sering membutuhkan porsi dan kandungan yang berbeda. Karena itu, memilih makanan sebaiknya mengikuti usia dan kondisi hewan.\r\n\r\nBaca label kemasan, dan perhatikan apakah makanan tersebut dirancang lengkap dan seimbang untuk jenis hewan Anda. Kucing dan anjing memiliki kebutuhan yang berbeda, jadi jangan menukar makanannya.\r\n\r\nJika ingin mengganti jenis makanan, lakukan bertahap selama beberapa hari agar pencernaan hewan menyesuaikan diri. Untuk hewan dengan kondisi khusus seperti alergi atau gangguan ginjal, konsultasikan dulu dengan dokter.",
+   "status": "Terbit"
+  },
+  {
+   "judul": "Sterilisasi: Hal yang Perlu Anda Ketahui",
+   "kategori": "Kesehatan",
+   "ringkasan": "Sterilisasi adalah tindakan bedah rutin dengan banyak manfaat. Pahami persiapan dan perawatan setelahnya agar pemulihan berjalan lancar.",
+   "isi": "Sterilisasi dilakukan oleh dokter hewan di bawah pembiusan. Selain mengendalikan populasi, tindakan ini dapat mengurangi risiko beberapa masalah kesehatan dan perilaku tertentu. Waktu terbaiknya bergantung pada jenis, usia, dan kondisi hewan.\r\n\r\nSebelum tindakan, dokter akan memeriksa kondisi hewan dan memberi tahu apakah hewan perlu berpuasa. Ikuti arahan tersebut dengan teliti demi keamanan pembiusan.\r\n\r\nSetelah operasi, jaga hewan tetap tenang, cegah ia menjilat atau menggaruk luka, dan datang untuk kontrol sesuai jadwal. Hubungi klinik jika luka tampak bengkak, berdarah, atau hewan tidak mau makan.",
+   "status": "Terbit"
+  },
+  {
+   "judul": "Tips Memilih Pet Hotel yang Aman dan Nyaman",
+   "kategori": "Info Klinik",
+   "ringkasan": "Akan bepergian dan perlu menitipkan hewan? Perhatikan kebersihan, pengawasan, dan kesiapan penanganan medis sebelum memutuskan.",
+   "isi": "Menitipkan hewan kesayangan terasa berat, apalagi untuk pertama kali. Mulailah dengan melihat langsung tempatnya: apakah kandang bersih, ventilasi baik, dan ada ruang gerak yang cukup.\r\n\r\nTanyakan juga bagaimana jadwal makan, waktu bermain, dan pengawasan hariannya. Pet hotel yang berada di dalam klinik punya keuntungan karena hewan bisa langsung ditangani dokter bila dibutuhkan.\r\n\r\nSebelum menitipkan, pastikan vaksin hewan lengkap, beri tahu kebiasaan dan makanan favoritnya, dan sertakan barang yang akrab seperti selimut kecil agar ia lebih tenang.",
+   "status": "Terbit"
+  }
+ ],
+ "tim": [
+  {
+   "nama": "Drh. Rina Sulistyaningrum, M.Si.",
+   "jabatan": "HEAD VETERINARIAN",
+   "bio": "Sebagai Kepala Dokter Hewan di Animora Vet, drh. Rina memimpin tim medis, menjaga standar layanan klinis, serta mengawasi tindakan bedah dan perawatan intensif. Teliti, tenang saat darurat, dan komunikatif dalam mendampingi pasien maupun pemilik hewan."
+  },
+  {
+   "nama": "Vanesha - Putri - Kevin",
+   "jabatan": "Paramedis Hewan",
+   "bio": "Vanesha: Sigap mendampingi pemeriksaan dokter dan membantu persiapan tindakan medis harian.\r\n\r\nPutri: Cermat memantau kondisi pasien serta kenyamanan hewan selama perawatan dan observasi.\r\n\r\n Kevin: Tanggap mendukung alur tindakan klinis dan pencatatan kondisi hewan secara tertib."
+  },
+  {
+   "nama": "Dodo -Defit",
+   "jabatan": "Groomer",
+   "bio": "Dodo: Sabar dan telaten merawat bulu serta kebersihan anabul, terutama yang mudah stres atau cemas saat grooming.\r\n\r\nDefit: Detail dan rapi dalam bath & styling agar pasien pulang dalam kondisi bersih, wangi, dan nyaman."
+  },
+  {
+   "nama": "Rehan -Risha - April",
+   "jabatan": "Staf",
+   "bio": "Rehan: Mengatur jadwal kunjungan, alur antar-jemput, dan koordinasi harian layanan klinik.\r\n\r\nRisha: Ramah menyambut pemilik hewan serta memastikan proses reservasi dan administrasi berjalan lancar.\r\n\r\nApril: Teliti mengelola jadwal penitipan (pet hotel) dan kebutuhan operasional layanan pelanggan."
+  }
+ ]
+}
