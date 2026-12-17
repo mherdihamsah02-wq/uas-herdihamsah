@@ -182,3 +182,42 @@ tbody tr:last-child td { border-bottom: 0; }
   .bubble { right: 16px; bottom: 16px; }
   .widget { right: 16px; bottom: 92px; }
 }
+
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
+  gap: 32px;
+  align-items: center;
+}
+
+.hero img,
+.hero-media {
+  display: block !important;
+  width: 100% !important;
+  max-width: 420px;
+  height: auto !important;
+  margin: 0 auto;
+  object-fit: cover;
+}
+
+@media (max-width: 900px) {
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .hero img,
+  .hero-media {
+    max-width: 360px;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .hero img,
+  .hero-media {
+    max-width: 280px;
+  }
+}
