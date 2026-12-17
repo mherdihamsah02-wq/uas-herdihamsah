@@ -1,7 +1,7 @@
 import { buildContext, SYSTEM_PROMPT } from "@/lib/knowledge";
 import { callModel } from "@/lib/providers";
 
-export const maxDuration = 30;
+export const maxDuration = 60;
 
 // Pembatas sederhana: 15 pesan per menit per IP (reset saat instance serverless baru).
 const hits = new Map();

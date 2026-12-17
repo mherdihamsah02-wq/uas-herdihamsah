@@ -36,7 +36,9 @@ export default function ChatWidget() {
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ messages: next }),
       });
-      const data = await res.json();
+      // Server bisa membalas teks biasa (mis. timeout), jadi jangan langsung dianggap JSON.
+      const data = await res.json().catch(() => ({ error: "Asisten terlalu lama merespons. Coba kirim lagi." }));
+      if (res.ok && !data.reply) throw new Error(data.error || "Terjadi kesalahan.");
       if (!res.ok) throw new Error(data.error || "Terjadi kesalahan.");
       setMsgs([...next, { role: "assistant", content: data.reply }]);
     } catch (e) {

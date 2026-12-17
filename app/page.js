@@ -38,7 +38,7 @@ export default function Home() {
       </div>
 
       <div className="arch" aria-hidden="true">
-        <img src="/klinik.jpg" alt="" width="600" height="900" />
+        <img src="/Klinik.jpg" alt="" width="600" height="900" />
       </div>
     </div>
   );
