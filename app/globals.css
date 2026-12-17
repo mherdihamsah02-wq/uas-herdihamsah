@@ -132,7 +132,7 @@ tbody tr:last-child td { border-bottom: 0; }
 
 @media (max-width: 900px) {
   .hero { grid-template-columns: 1fr; gap: 28px; }
-  .arch { display: none; }
+  .arch { display: block; position: static; max-width: 340px; margin: 24px auto 0; }
   main { padding-top: 30px; }
 }
 @media (max-width: 560px) {
